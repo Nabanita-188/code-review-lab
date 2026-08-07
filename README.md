@@ -3,8 +3,5 @@
 
 
 ##### Contributor
-
-
-
-* Navya Chaudhary (@navyaachy)
+- Ishita Rawal 
 
