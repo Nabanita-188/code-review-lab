@@ -1,15 +1,2 @@
-# code-review-lab
-
-feature/anu-edit
-# I am Anushka practicing git and doing assignment
-
-Changes Made accordingly
-
-
-
-##### Contributor
-
-
-
-* Navya Chaudhary (@navyaachy)
-
+# code-review-lab-merge_confict
+Welcome to code review lab.
