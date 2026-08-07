@@ -13,5 +13,4 @@ Contributor
 
 * Navya Chaudhary (@navyaachy)
 feature/twishashukla26-edit
-* \- Twisha Shukla, she add name here for assignment purpose.
-
+I am Krish Wariyar I am writing this to make a change in the README File for my Assignmentøø
