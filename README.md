@@ -15,5 +15,6 @@ Contributor
 * Navya Chaudhary (@navyaachy)
 feature/twishashukla26-edit
 * \- Twisha Shukla, she add name here for assignment purpose.
-* \- Simar Singh Lamba (@simarsinghlamba)
+* <!-- Added per assignment instructions to list contributors -->
+* \* Simar Singh Lamba (@simarsinghlamba)
 
