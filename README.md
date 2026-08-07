@@ -15,5 +15,5 @@ Contributor
 * Navya Chaudhary (@navyaachy)
 feature/twishashukla26-edit
 * \- Twisha Shukla, she add name here for assignment purpose.
-* Aryan Goyal-Assignment
+* \* Aryan Goyal (\[@aryanhgoyal-source](https://github.com/aryanhgoyal-source))
 
