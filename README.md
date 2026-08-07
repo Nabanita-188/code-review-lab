@@ -2,7 +2,7 @@
 
 feature/anu-edit
 # I am Anushka practicing git and doing assignment
-
+# My name is Simar. 
 Changes Made accordingly
 
 
