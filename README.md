@@ -11,7 +11,7 @@ Contributor
 
 
 
-* Navya Chaudhary (@navyaachy)
+* Navya Chaudhary (@navyaachy) - Branch B
 feature/twishashukla26-edit
 * \- Twisha Shukla, she add name here for assignment purpose.
 
