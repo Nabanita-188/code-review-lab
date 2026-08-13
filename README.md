@@ -1,18 +1,17 @@
 # code-review-lab
 
-feature/anu-edit
-# I am Anushka practicing git and doing assignment
+feature/riyapillai-ui-edit
 
-Changes Made accordingly
+##### This is Riya.
 
+Hello
 
+## Project Workflow
 
-Contributor
+This project demonstrates a collaborative Git and GitHub workflow. 
+This project demonstrates a collaborative Git and GitHub workflow. The workflow followed in this project includes: Create a feature branch → Make changes → Commit updates → Push the branch to GitHub → Create a pull request → Review changes → Merge into the main branch. This process helps ensure organized version control, code review, and effective team collaboration.
+pushing branches to GitHub, and using pull requests for code review and collaboration.
 
+This is OST Project.
 
-
-* Navya Chaudhary (@navyaachy)
-feature/twishashukla26-edit
-* \- Twisha Shukla, she add name here for assignment purpose.
-** Shivam Kore (@shivam-core)
-
+This is Riya and Aadya.
